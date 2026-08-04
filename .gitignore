@@ -1,8 +1,9 @@
 #mengecualikan folder
 clone project git/
 
-#mengecuallikan file (satu file)
-log.txt
+#mengabaikan file log.txt di root project
+/log.txt
+index.ts
 
-#mengeecualikan file ( lebih dari satu file)
-*.html
+# mengabaikan semua file dengan ekstensi .py
+*.py
