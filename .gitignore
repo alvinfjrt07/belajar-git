@@ -1,0 +1,8 @@
+#mengecualikan folder
+clone project git/
+
+#mengecuallikan file (satu file)
+log.txt
+
+#mengeecualikan file ( lebih dari satu file)
+*.html
